@@ -52,7 +52,7 @@ Supports CSV uploads, inventory management, and PDF report generation.
 
 Setup environment variables (.env):
 
-    DB_HOST=localhost or (docker caontainer name)
+    DB_HOST=localhost or postgres (docker container name)
     DB_USER=postgres
     DB_PASSWORD=password
     DB_NAME=postgres
